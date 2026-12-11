@@ -1,6 +1,6 @@
 # 🛒 Retail Transaction Analysis — Exploratory Data Analysis (EDA)
 
-**NextHikes IT Solutions | **PERSENTED BY  | **MD SHAHNSHAH
+**NextHikes IT Solutions | PERSENTED BY  | MD SHAHNSHAH**
 
 Exploratory Data Analysis of **100,000 retail transactions** (18 variables) using Python. The project covers data cleaning, feature engineering, univariate, bivariate and multivariate analysis, outlier detection, correlation analysis and statistical hypothesis testing.
 
