@@ -103,5 +103,5 @@ The dataset shows patterns consistent with **synthetic data** (near-uniform dist
 **Md Shahnshah**
 BCA Student
 
-🔗 GitHub: [your-username](https://github.com/shahanshah786)
-🔗 LinkedIn: [your-profile](https://www.linkedin.com/in/mdshahnshah/)
+🔗 GitHub: [shahanshah786](https://github.com/shahanshah786)
+🔗 LinkedIn: [mdshahnshah](https://www.linkedin.com/in/mdshahnshah/)
