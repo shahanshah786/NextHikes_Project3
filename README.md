@@ -99,9 +99,7 @@ The dataset shows patterns consistent with **synthetic data** (near-uniform dist
 ---
 
 ## 👤 Author
-
 **Md Shahnshah**
-BCA Student
 
 🔗 GitHub: [shahanshah786](https://github.com/shahanshah786)
 🔗 LinkedIn: [mdshahnshah](https://www.linkedin.com/in/mdshahnshah/)
