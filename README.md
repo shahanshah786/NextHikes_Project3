@@ -9,7 +9,7 @@ Exploratory Data Analysis of **100,000 retail transactions** (18 variables) usin
 ## 📌 Objectives
 
 - Perform univariate, bivariate and multivariate analysis 
-- Detect and interpret outliers (Boxplot and IQR method)
+- Detect and interpret outliers (Boxplot and IQR method) 
 - Measure correlation between numerical variables
 - Analyze skewness and kurtosis
 - Run statistical hypothesis tests (T-Test, ANOVA, Chi-Square, Pearson) 
