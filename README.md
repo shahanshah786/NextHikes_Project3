@@ -17,7 +17,7 @@ Exploratory Data Analysis of **100,000 retail transactions** (18 variables) usin
 
 ---
 
-## 🗃️ Dataset Overview
+## 🗃️ Dataset Overview 
 
 | Item | Detail |
 |---|---|
