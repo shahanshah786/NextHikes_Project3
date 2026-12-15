@@ -12,7 +12,7 @@ Exploratory Data Analysis of **100,000 retail transactions** (18 variables) usin
 - Detect and interpret outliers (Boxplot and IQR method)
 - Measure correlation between numerical variables
 - Analyze skewness and kurtosis
-- Run statistical hypothesis tests (T-Test, ANOVA, Chi-Square, Pearson)
+- Run statistical hypothesis tests (T-Test, ANOVA, Chi-Square, Pearson) 
 - Extract business insights and recommendations
 
 ---
