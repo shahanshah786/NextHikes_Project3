@@ -6,7 +6,7 @@ Exploratory Data Analysis of **100,000 retail transactions** (18 variables) usin
 
 ---
 
-## 📌 Objectives
+## 📌 Objectives 
 
 - Perform univariate, bivariate and multivariate analysis 
 - Detect and interpret outliers (Boxplot and IQR method) 
